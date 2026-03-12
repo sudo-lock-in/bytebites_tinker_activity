@@ -18,7 +18,7 @@ class Transaction:
 
 
 class Customer:
-    def __init__(self, name: str):
+    def __init__(self, name: str): # must allowing initalizing list
         self.name = name
         self.purchase_history: list[Transaction] = []
 
